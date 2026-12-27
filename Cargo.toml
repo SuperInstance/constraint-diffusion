@@ -1,0 +1,12 @@
+[package]
+name = "constraint-diffusion"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Constraint-native diffusion sampling: exact projection onto the floored budget simplex, tangent-space noise, armed deadband stopping, and refusal-by-construction for infeasible frames"
+readme = "README.md"
+repository = "https://github.com/SuperInstance/constraint-diffusion"
+keywords = ["diffusion", "simplex", "projection", "conservation", "sampling"]
+categories = ["algorithms", "mathematics", "science"]
+
+[dependencies]

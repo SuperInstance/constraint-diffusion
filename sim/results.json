@@ -1,0 +1,571 @@
+{
+  "config": {
+    "d": 8,
+    "C": 1.0,
+    "floor": 0.02,
+    "n": 4000,
+    "seed": 20261227,
+    "steps": 50
+  },
+  "regimes": {
+    "mild": {
+      "mus": [
+        [
+          0.25,
+          0.19,
+          0.15,
+          0.12,
+          0.1,
+          0.08,
+          0.06,
+          0.05
+        ],
+        [
+          0.05,
+          0.06,
+          0.08,
+          0.1,
+          0.13,
+          0.16,
+          0.19,
+          0.23
+        ]
+      ],
+      "sig": 0.03,
+      "reference_accept_rate": 0.7643125,
+      "reference_mean": [
+        0.1654,
+        0.1342,
+        0.1182,
+        0.11,
+        0.111,
+        0.1134,
+        0.1174,
+        0.1304
+      ],
+      "variants": {
+        "unconstrained": {
+          "violation_rate": 1.0,
+          "mean_abs_sum_err": 0.044287510828757023,
+          "mean_floor_shortfall": 0.0005908019450504667,
+          "negativity_rate": 0.0065,
+          "mean_err_l2": 0.0056343978425579914,
+          "cov_fro_err": 0.0017162334108766825,
+          "energy_distance": 0.0014572787435304657,
+          "std_ratio_vs_ref": 0.9184775056630287,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.4334783287154593,
+          "max_law_err_during_trajectory": 2.282019698955586
+        },
+        "final": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 6.04793992664554e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.005450172699239528,
+          "cov_fro_err": 0.0016007185858450041,
+          "energy_distance": 0.0018333608762501619,
+          "std_ratio_vs_ref": 0.9027386504027646,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.4334783287154593,
+          "max_law_err_during_trajectory": 2.282019698955586
+        },
+        "x0_projected": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 6.000755448098971e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.005450172699239507,
+          "cov_fro_err": 0.0016007185858450041,
+          "energy_distance": 0.0018333608762501896,
+          "std_ratio_vs_ref": 0.9027386504027647,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.4305447695135376,
+          "max_law_err_during_trajectory": 2.2820192296769855
+        },
+        "tangent": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 5.4595217235942075e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.0054501726992395244,
+          "cov_fro_err": 0.0016007185858450024,
+          "energy_distance": 0.0018333608762501619,
+          "std_ratio_vs_ref": 0.9027386504027646,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.579636421666919e-16,
+          "max_law_err_during_trajectory": 2.8846022792627935e-16
+        },
+        "iterate": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 5.56776846849516e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.11615555141408516,
+          "cov_fro_err": 0.027559944527741388,
+          "energy_distance": 0.13061071636167504,
+          "std_ratio_vs_ref": 0.006977672488142457,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 4.4116515995895615e-17,
+          "max_law_err_during_trajectory": 1.2262413306984854e-16
+        },
+        "deadband": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 4.585221091701896e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.010197757493525729,
+          "cov_fro_err": 0.01710356375270742,
+          "energy_distance": 0.05704988669331912,
+          "std_ratio_vs_ref": 0.5302693229745157,
+          "mean_steps_used": 30.31025,
+          "steps_saved_frac": 0.393795,
+          "mean_law_err_during_trajectory": 1.7032945280951216e-16,
+          "max_law_err_during_trajectory": 2.8846022792627935e-16
+        }
+      },
+      "step_ablation": {
+        "5": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.04834285800296079,
+            "mean_err_l2": 0.006602880878552227,
+            "cov_fro_err": 0.021132703944170616
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.04846126796804623,
+            "mean_err_l2": 0.006602487673932164,
+            "cov_fro_err": 0.021132702491890577
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.04846126796804623,
+            "mean_err_l2": 0.006602487673932153,
+            "cov_fro_err": 0.021132702491890577
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.12193172627510063,
+            "mean_err_l2": 0.00486284783767584,
+            "cov_fro_err": 0.027481855819982484
+          }
+        },
+        "10": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.014668471112994796,
+            "mean_err_l2": 0.0057527820975354,
+            "cov_fro_err": 0.011229068954766925
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.01487974548945925,
+            "mean_err_l2": 0.005750946671303263,
+            "cov_fro_err": 0.011229022084779309
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.01487974548945925,
+            "mean_err_l2": 0.005750946671303267,
+            "cov_fro_err": 0.011229022084779309
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.11570734166777508,
+            "mean_err_l2": 0.015739043563419763,
+            "cov_fro_err": 0.027435208243321223
+          }
+        },
+        "20": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.005265663311534441,
+            "mean_err_l2": 0.005263803324680651,
+            "cov_fro_err": 0.0026217812285938636
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.0057493430302113235,
+            "mean_err_l2": 0.0052564922424655994,
+            "cov_fro_err": 0.002619222285097338
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.005749343030211379,
+            "mean_err_l2": 0.005256492242465548,
+            "cov_fro_err": 0.002619222285097339
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.1103163053827419,
+            "mean_err_l2": 0.0843179335740622,
+            "cov_fro_err": 0.027416929038358597
+          }
+        },
+        "50": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.0014572787435304657,
+            "mean_err_l2": 0.0056343978425579914,
+            "cov_fro_err": 0.0017162334108766825
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.0018333608762501619,
+            "mean_err_l2": 0.005450172699239528,
+            "cov_fro_err": 0.0016007185858450041
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.0018333608762501619,
+            "mean_err_l2": 0.0054501726992395244,
+            "cov_fro_err": 0.0016007185858450024
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.13061071636167504,
+            "mean_err_l2": 0.11615555141408516,
+            "cov_fro_err": 0.027559944527741388
+          }
+        }
+      },
+      "deadband_sweep": {
+        "0.0003": {
+          "mean_steps": 43.3175,
+          "saved_frac": 0.13364999999999994,
+          "energy_distance": 0.006865520342556913,
+          "mean_err_l2": 0.01278721223899015,
+          "cov_fro_err": 0.00367104986796309,
+          "std_ratio_vs_ref": 0.820492028516132,
+          "violation_rate": 0.0
+        },
+        "0.001": {
+          "mean_steps": 30.31025,
+          "saved_frac": 0.393795,
+          "energy_distance": 0.05704988669331912,
+          "mean_err_l2": 0.010197757493525729,
+          "cov_fro_err": 0.01710356375270742,
+          "std_ratio_vs_ref": 0.5302693229745157,
+          "violation_rate": 0.0
+        },
+        "0.003": {
+          "mean_steps": 23.0,
+          "saved_frac": 0.54,
+          "energy_distance": 0.10510203428110437,
+          "mean_err_l2": 0.007115096254223204,
+          "cov_fro_err": 0.02695181138311499,
+          "std_ratio_vs_ref": 0.11701569572708603,
+          "violation_rate": 0.0
+        },
+        "0.01": {
+          "mean_steps": 23.0,
+          "saved_frac": 0.54,
+          "energy_distance": 0.10510203428110437,
+          "mean_err_l2": 0.007115096254223204,
+          "cov_fro_err": 0.02695181138311499,
+          "std_ratio_vs_ref": 0.11701569572708603,
+          "violation_rate": 0.0
+        }
+      },
+      "unarmed_deadband": {
+        "mean_steps": 6.337,
+        "energy_distance": 0.109198119441833,
+        "std_ratio_vs_ref": 0.2820164056747976
+      }
+    },
+    "hard": {
+      "mus": [
+        [
+          0.34,
+          0.24,
+          0.16,
+          0.1,
+          0.07,
+          0.04,
+          0.03,
+          0.02
+        ],
+        [
+          0.04,
+          0.06,
+          0.08,
+          0.12,
+          0.16,
+          0.22,
+          0.18,
+          0.14
+        ]
+      ],
+      "sig": 0.045,
+      "reference_accept_rate": 0.2876875,
+      "reference_mean": [
+        0.1246,
+        0.1073,
+        0.0963,
+        0.1089,
+        0.133,
+        0.1745,
+        0.1431,
+        0.1122
+      ],
+      "variants": {
+        "unconstrained": {
+          "violation_rate": 1.0,
+          "mean_abs_sum_err": 0.07739420891019008,
+          "mean_floor_shortfall": 0.019772776356737232,
+          "negativity_rate": 0.33825,
+          "mean_err_l2": 0.12817769369079088,
+          "cov_fro_err": 0.022355906144847233,
+          "energy_distance": 0.06649738473748978,
+          "std_ratio_vs_ref": 1.1779136504777137,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.4365713425797622,
+          "max_law_err_during_trajectory": 2.2820202855533607
+        },
+        "final": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 6.253331186201195e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.12394523515630207,
+          "cov_fro_err": 0.018746371392056174,
+          "energy_distance": 0.0649750436043448,
+          "std_ratio_vs_ref": 1.1037323056619286,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.4365713425797622,
+          "max_law_err_during_trajectory": 2.2820202855533607
+        },
+        "x0_projected": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 5.659361868026736e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.12394439285478469,
+          "cov_fro_err": 0.018746081979923803,
+          "energy_distance": 0.06497405149066376,
+          "std_ratio_vs_ref": 1.103730113415268,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.4305447695135376,
+          "max_law_err_during_trajectory": 2.2820192296769855
+        },
+        "tangent": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 5.5094817597023396e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.1239443928547847,
+          "cov_fro_err": 0.018746081979923803,
+          "energy_distance": 0.06497405149066376,
+          "std_ratio_vs_ref": 1.103730113415268,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 1.5887159643401816e-16,
+          "max_law_err_during_trajectory": 2.8680877117714943e-16
+        },
+        "iterate": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 6.913913885853163e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.2789333580781656,
+          "cov_fro_err": 0.02902111146416419,
+          "energy_distance": 0.387794013096789,
+          "std_ratio_vs_ref": 0.010039121642733725,
+          "mean_steps_used": 50.0,
+          "steps_saved_frac": 0.0,
+          "mean_law_err_during_trajectory": 5.3575303915476266e-17,
+          "max_law_err_during_trajectory": 1.6167622796103843e-16
+        },
+        "deadband": {
+          "violation_rate": 0.0,
+          "mean_abs_sum_err": 5.4040105723629496e-17,
+          "mean_floor_shortfall": 0.0,
+          "negativity_rate": 0.0,
+          "mean_err_l2": 0.11961536675556647,
+          "cov_fro_err": 0.005735444375756451,
+          "energy_distance": 0.07481933435853155,
+          "std_ratio_vs_ref": 0.9102315797878022,
+          "mean_steps_used": 38.984,
+          "steps_saved_frac": 0.22031999999999996,
+          "mean_law_err_during_trajectory": 1.6387190590980525e-16,
+          "max_law_err_during_trajectory": 2.8680877117714943e-16
+        }
+      },
+      "step_ablation": {
+        "5": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.10024808663959811,
+            "mean_err_l2": 0.13065285978490482,
+            "cov_fro_err": 0.012600807241290925
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.1005349236610063,
+            "mean_err_l2": 0.1306109805492552,
+            "cov_fro_err": 0.012609614937658446
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.1005349236610063,
+            "mean_err_l2": 0.1306109805492552,
+            "cov_fro_err": 0.012609614937658446
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.2089488113399635,
+            "mean_err_l2": 0.13540964078680323,
+            "cov_fro_err": 0.028764924673814172
+          }
+        },
+        "10": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.07545111948704353,
+            "mean_err_l2": 0.13063179711606315,
+            "cov_fro_err": 0.008954202790884198
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.07594073932066697,
+            "mean_err_l2": 0.12988380506361327,
+            "cov_fro_err": 0.008580279119491637
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.07594071598208446,
+            "mean_err_l2": 0.12988374087639243,
+            "cov_fro_err": 0.00858025669736816
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.2402762126033357,
+            "mean_err_l2": 0.17213454093114502,
+            "cov_fro_err": 0.028575761398082954
+          }
+        },
+        "20": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.070424895363569,
+            "mean_err_l2": 0.12884424761380664,
+            "cov_fro_err": 0.019250960340989897
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.07065183239334527,
+            "mean_err_l2": 0.12651961353347418,
+            "cov_fro_err": 0.01781121946480531
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.07065169350797468,
+            "mean_err_l2": 0.1265194516549255,
+            "cov_fro_err": 0.017811156925323254
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.3760281622700605,
+            "mean_err_l2": 0.2759476432133747,
+            "cov_fro_err": 0.028944585765540435
+          }
+        },
+        "50": {
+          "unconstrained": {
+            "violation_rate": 1.0,
+            "energy_distance": 0.06649738473748978,
+            "mean_err_l2": 0.12817769369079088,
+            "cov_fro_err": 0.022355906144847233
+          },
+          "final": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.0649750436043448,
+            "mean_err_l2": 0.12394523515630207,
+            "cov_fro_err": 0.018746371392056174
+          },
+          "tangent": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.06497405149066376,
+            "mean_err_l2": 0.1239443928547847,
+            "cov_fro_err": 0.018746081979923803
+          },
+          "iterate": {
+            "violation_rate": 0.0,
+            "energy_distance": 0.387794013096789,
+            "mean_err_l2": 0.2789333580781656,
+            "cov_fro_err": 0.02902111146416419
+          }
+        }
+      },
+      "deadband_sweep": {
+        "0.0003": {
+          "mean_steps": 47.219,
+          "saved_frac": 0.05562,
+          "energy_distance": 0.05578434028487583,
+          "mean_err_l2": 0.11466626966025659,
+          "cov_fro_err": 0.016529601696795324,
+          "std_ratio_vs_ref": 1.0696275608304715,
+          "violation_rate": 0.0
+        },
+        "0.001": {
+          "mean_steps": 38.984,
+          "saved_frac": 0.22031999999999996,
+          "energy_distance": 0.07481933435853155,
+          "mean_err_l2": 0.11961536675556647,
+          "cov_fro_err": 0.005735444375756451,
+          "std_ratio_vs_ref": 0.9102315797878022,
+          "violation_rate": 0.0
+        },
+        "0.003": {
+          "mean_steps": 24.862,
+          "saved_frac": 0.5027600000000001,
+          "energy_distance": 0.16072107931584706,
+          "mean_err_l2": 0.12546919725140915,
+          "cov_fro_err": 0.02267968252843062,
+          "std_ratio_vs_ref": 0.37735383014765367,
+          "violation_rate": 0.0
+        },
+        "0.01": {
+          "mean_steps": 23.0,
+          "saved_frac": 0.54,
+          "energy_distance": 0.1756368553294682,
+          "mean_err_l2": 0.12981825072330047,
+          "cov_fro_err": 0.027206728594537165,
+          "std_ratio_vs_ref": 0.19103045976649757,
+          "violation_rate": 0.0
+        }
+      },
+      "unarmed_deadband": {
+        "mean_steps": 19.9435,
+        "energy_distance": 0.11527630134640049,
+        "std_ratio_vs_ref": 0.7325742478791994
+      }
+    }
+  },
+  "sheaf": {
+    "L_rowsum_max": 0.0,
+    "clean_heat_mass_err": 1.7763568394002505e-15,
+    "clean_heat_min": 0.28856525570412067,
+    "noisy_unprojected_mass_err": 2.1710457574315836,
+    "noisy_unprojected_min": 0.1107408261283837,
+    "noisy_projected_mass_err": 0.0,
+    "noisy_projected_min": 0.1785860060481207
+  },
+  "refusal": {
+    "floors exceed budget": "refused: infeasible frame: sum of floors exceeds budget",
+    "negative budget": "refused: negative quantity in frame",
+    "negative floor": "refused: negative quantity in frame",
+    "zero budget, positive floor": "refused: infeasible frame: sum of floors exceeds budget",
+    "valid": "sampled"
+  },
+  "wall_s": 11.118804454803467
+}
