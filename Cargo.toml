@@ -1,6 +1,6 @@
 [package]
 name = "constraint-diffusion"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 description = "Constraint-native diffusion sampling: exact projection onto the floored budget simplex, tangent-space noise, armed deadband stopping, and refusal-by-construction for infeasible frames"

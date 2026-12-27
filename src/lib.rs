@@ -555,6 +555,16 @@ pub mod sheaf {
     }
 }
 
+impl Frame {
+    /// Lego stud: worst of sum error and floor shortfall (inf if refused).
+    pub fn max_constraint_error(&self, x: &[f64]) -> f64 {
+        match self.violation(x) {
+            Ok(v) => v.sum_err.max(v.max_shortfall),
+            Err(_) => f64::INFINITY,
+        }
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
